@@ -201,3 +201,6 @@ def get_article_detail(url):
     except Exception as e:
         print(f"新闻详情抓取失败：{url}，错误：{e}")
         return None
+
+if __name__ == "__main__":
+    main()
